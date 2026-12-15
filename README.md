@@ -1,4 +1,4 @@
-# ZTC
+# Zero Temperature Coefficient 
 
 # ZTC Current Source: Bandgap Reference to 5 µA (GF180MCU, LTspice)
 
