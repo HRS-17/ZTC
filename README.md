@@ -37,20 +37,7 @@ VDD ──► Start-up circuit ──► Bandgap core (PTAT + CTAT) ──► V_
 2. **Temperature sweep:** −40 °C to 125 °C in 5 °C steps, tracking V<sub>BG</sub> and I<sub>REF</sub>.
 3. **Transient start-up:** supply ramped 0 → 5 V in 10 µs at −40 °C, 27 °C and 125 °C, run until V<sub>BG</sub>, I<sub>REF</sub> and supply current settle.
 
-## Repository layout
 
-```
-├── schematics/   # LTspice .asc files (bandgap, start-up, V-to-I, top level)
-├── sims/         # DC, temperature-sweep and transient testbenches + logs
-├── plots/        # V_BG / I_REF vs temperature, start-up waveforms
-└── report/       # Project report (PDF)
-```
-
-## How to run
-
-1. Install [LTspice](https://www.analog.com/ltspice) and the GF180MCU model files.
-2. Open `sims/<testbench>.asc` and check the `.lib` / `.include` paths point at your GF180MCU models.
-3. Run the simulation. Plots and `.log` files are written next to the testbench.
 
 ## Tools
 
